@@ -426,16 +426,16 @@ export const SITUATIONS = [
     badge: 'Tình huống II.6a',
     title: 'Bình bầu "Học sinh tiêu biểu của tháng"',
     scenario:
-      'Trong giờ sinh hoạt lớp, khi bình bầu danh hiệu "Học sinh tiêu biểu của tháng", lớp trưởng đề xuất chọn bạn Nam vì luôn có ý thức tốt và tích cực được ghi lại trong sổ thi đua. Bạn Lan phản đối và muốn chọn bạn Tú (là bạn thân của Lan) dù Tú có đi học muộn.',
+      'Trong giờ sinh hoạt lớp, khi bình bầu danh hiệu "Học sinh tiêu biểu của tháng", lớp trưởng đề xuất chọn bạn A vì luôn có ý thức tốt và tích cực được ghi lại trong sổ thi đua. Bạn B phản đối và muốn chọn bạn C (là bạn thân của B) dù C có đi học muộn.',
     prompt: 'Chọn TẤT CẢ các phân tích ĐÚNG về tình huống trên:',
     options: [
       { id: 'a', text: 'Đề xuất của lớp trưởng là khách quan, dựa trên tiêu chí thực tế.', isCorrect: true },
       { id: 'b', text: 'Cả lớp nên công khai bình bầu dựa trên tiêu chí thi đua đã thống nhất.', isCorrect: true },
-      { id: 'c', text: 'Bạn Lan nhận xét đúng vì bạn thân hiểu nhau nhất.', isCorrect: false },
+      { id: 'c', text: 'Bạn B nhận xét đúng vì bạn thân hiểu nhau nhất.', isCorrect: false },
       { id: 'd', text: 'Thiếu khách quan, công bằng trong đánh giá sẽ làm mất đoàn kết.', isCorrect: true },
     ],
     explanation:
-      'Lớp trưởng đã đánh giá khách quan dựa vào sổ thi đua. Việc Lan thiên vị bạn thân dù Tú đi học muộn là thiếu khách quan, công bằng và có thể làm mất đoàn kết lớp.',
+      'Lớp trưởng đã đánh giá khách quan dựa vào sổ thi đua. Việc B thiên vị bạn thân dù C đi học muộn là thiếu khách quan, công bằng và có thể làm mất đoàn kết lớp.',
   },
   {
     id: 'sit-2',
@@ -460,17 +460,17 @@ export const SITUATIONS = [
     badge: 'Tình huống III.5a',
     title: 'Cuộc thi vẽ tranh "Em yêu hòa bình"',
     scenario:
-      'Hưởng ứng cuộc thi vẽ tranh quốc tế với chủ đề "Em yêu hòa bình", bạn Hà hào hứng tham gia và vận động các bạn trong tổ cùng vẽ. Thấy vậy, Quân nói: "Chuyện hòa bình hay chiến tranh là việc của người lớn, học sinh tham gia vẽ tranh thì không có tác dụng!"',
+      'Hưởng ứng cuộc thi vẽ tranh quốc tế với chủ đề "Em yêu hòa bình", bạn X hào hứng tham gia và vận động các bạn trong tổ cùng vẽ. Thấy vậy, bạn Y nói: "Chuyện hòa bình hay chiến tranh là việc của người lớn, học sinh tham gia vẽ tranh thì không có tác dụng!"',
     prompt: 'Chọn nhận định phân tích ĐÚNG:',
     options: [
       {
         id: 'a',
-        text: 'Việc làm của Hà thể hiện trách nhiệm và ý thức bảo vệ hòa bình; tranh vẽ giúp học sinh lan tỏa thông điệp hòa bình tới cộng đồng.',
+        text: 'Việc làm của X thể hiện trách nhiệm và ý thức bảo vệ hòa bình; tranh vẽ giúp học sinh lan tỏa thông điệp hòa bình tới cộng đồng.',
         isCorrect: true,
       },
       {
         id: 'b',
-        text: 'Ý kiến của Quân đúng vì học sinh còn nhỏ chưa thể làm gì cho hòa bình.',
+        text: 'Ý kiến của Y đúng vì học sinh còn nhỏ chưa thể làm gì cho hòa bình.',
         isCorrect: false,
       },
       {
@@ -480,7 +480,7 @@ export const SITUATIONS = [
       },
     ],
     explanation:
-      'Suy nghĩ của Quân chưa đúng. Việc tham gia vẽ tranh như bạn Hà thể hiện trách nhiệm, ý thức bảo vệ hòa bình và giúp lan tỏa thông điệp hòa bình tới cộng đồng.',
+      'Suy nghĩ của Y chưa đúng. Việc tham gia vẽ tranh như bạn X thể hiện trách nhiệm, ý thức bảo vệ hòa bình và giúp lan tỏa thông điệp hòa bình tới cộng đồng.',
   },
   {
     id: 'sit-4',
