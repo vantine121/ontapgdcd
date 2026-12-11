@@ -1,0 +1,578 @@
+export const TOPICS = [
+  {
+    id: 'cong-dong',
+    code: 'I',
+    title: 'Tích cực tham gia hoạt động cộng đồng',
+    shortTitle: 'Hoạt động cộng đồng',
+    emoji: '🤝',
+    color: '#58CC02',
+    darkColor: '#46A302',
+    lightBg: '#ECFCE5',
+    borderColor: '#A5ED6E',
+    description: 'Khái niệm, lợi ích, biểu hiện tích cực và hành vi cần tránh trong cộng đồng.',
+    notes: [
+      {
+        heading: '1. Khái niệm',
+        points: [
+          'Hoạt động cộng đồng là những hoạt động được tổ chức bởi các cá nhân, tập thể nhằm mang lại lợi ích chung cho cộng đồng.',
+        ],
+      },
+      {
+        heading: '2. Lợi ích khi tham gia',
+        points: [
+          'Mở rộng hiểu biết, rèn luyện kĩ năng; đóng góp công sức, trí tuệ vào việc chung của tập thể, xã hội; nâng cao giá trị bản thân và được yêu mến,...',
+          'Phát huy sức mạnh của các lực lượng xã hội, cộng đồng; xây dựng mối quan hệ đoàn kết, nhân ái, giá trị tích cực; đất nước văn minh, giàu mạnh,...',
+        ],
+      },
+      {
+        heading: '3. Việc làm hưởng ứng phong trào',
+        points: [
+          'Nâng cao ý thức tuyên truyền về hoạt động cộng đồng.',
+          'Dọn dẹp vệ sinh đường phố, kêu gọi mọi người tham gia,...',
+        ],
+      },
+      {
+        heading: '4. Biểu hiện tích cực & Hành vi trái ngược',
+        points: [
+          'Biểu hiện tích cực: Nhiệt tình tham gia dọn dẹp; tích cực thu gom rác; tự giác tham gia hoạt động mang lại lợi ích chung cho xã hội.',
+          'Hành vi trái với tinh thần tích cực: Thờ ơ trước khó khăn của người dân; vô cảm với người gặp hoạn nạn.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'khach-quan',
+    code: 'II',
+    title: 'Khách quan và công bằng',
+    shortTitle: 'Khách quan & Công bằng',
+    emoji: '⚖️',
+    color: '#1CB0F6',
+    darkColor: '#1899D6',
+    lightBg: '#E5F7FF',
+    borderColor: '#84D8FF',
+    description: 'Nhìn nhận đúng bản chất, đối xử bình đẳng, tránh định kiến và xử lý tình huống.',
+    notes: [
+      {
+        heading: '1. Khái niệm',
+        points: [
+          'Khách quan là nhìn nhận sự vật, hiện tượng chính xác, trung thực, không định kiến, thiên vị.',
+          'Công bằng là đối xử bình đẳng, không thiên vị, không phân biệt đối xử.',
+        ],
+      },
+      {
+        heading: '2. Ý nghĩa',
+        points: [
+          'Giúp chúng ta nhìn nhận, đánh giá đúng bản chất của sự vật, sự việc, con người, từ đó có các quyết định chính xác trong công việc và cách ứng xử văn hóa trong mối quan hệ.',
+          'Bảo vệ quyền lợi chính đáng của mỗi cá nhân, giúp con người có cơ hội phát triển bình đẳng, giúp họ cảm thấy được tôn trọng, tự tin.',
+        ],
+      },
+      {
+        heading: '3. Học sinh lớp 9 cần rèn luyện',
+        points: [
+          'Rèn luyện thái độ nhìn nhận, đánh giá sự vật, hiện tượng khách quan, tôn trọng, bảo vệ lẽ phải.',
+          'Không định kiến, thiên vị trong việc đánh giá hành vi, việc làm của bản thân và những người xung quanh.',
+          'Phê phán các biểu hiện thiếu khách quan, công bằng.',
+        ],
+      },
+      {
+        heading: '4. Biểu hiện, Tục ngữ & Điều cần tránh',
+        points: [
+          'Biểu hiện khách quan: Nhìn nhận, đánh giá đúng với bản chất; không định kiến hay thiên vị.',
+          'Công bằng là đối xử bình đẳng, không thiên vị giữa người với người trên cơ sở phù hợp với lẽ phải, đạo đức và pháp luật.',
+          'Cần tránh biểu hiện: Định kiến, hẹp hòi, thiên vị.',
+          'Hành vi không công bằng: Ưu tiên cộng điểm cho bạn cùng nhóm, người quen.',
+          'Câu tục ngữ thể hiện thái độ khách quan: "Nói có sách, mách có chứng".',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'hoa-binh',
+    code: 'III',
+    title: 'Bảo vệ hòa bình',
+    shortTitle: 'Bảo vệ hòa bình',
+    emoji: '🕊️',
+    color: '#CE82FF',
+    darkColor: '#A855F7',
+    lightBg: '#F6EBFF',
+    borderColor: '#DDA8FF',
+    description: 'Thương lượng hòa giải, giao lưu văn hóa quốc tế và trách nhiệm của học sinh.',
+    notes: [
+      {
+        heading: '1. Kiến thức trọng tâm',
+        points: [
+          'Việc làm góp phần bảo vệ hòa bình: Giải quyết mâu thuẫn bằng thương lượng, hòa giải.',
+          'Ý nghĩa đối với sự phát triển của nhân loại: Tạo môi trường ổn định để các quốc gia hợp tác phát triển.',
+          'Thái độ không phù hợp với bảo vệ hòa bình: Hiếu chiến, xung đột.',
+          'Ý nghĩa việc học sinh tích cực tham gia giao lưu văn hóa quốc tế: Tăng cường tình đoàn kết các dân tộc.',
+        ],
+      },
+      {
+        heading: '2. Vận dụng tình huống thực tế',
+        points: [
+          'Tham gia vẽ tranh chủ đề "Em yêu hòa bình" thể hiện trách nhiệm, ý thức bảo vệ hòa bình và lan tỏa thông điệp tới cộng đồng.',
+          'Khi giao lưu trực tuyến với học sinh nước ngoài cần: tìm hiểu trước văn hóa phong tục nước bạn để ứng xử tôn trọng; chuẩn bị văn nghệ giới thiệu vẻ đẹp hòa bình của Việt Nam; thân thiện, lắng nghe và chia sẻ chân thành.',
+        ],
+      },
+    ],
+  },
+];
+
+export const FLASHCARDS = [
+  {
+    id: 'fc-1',
+    topicId: 'cong-dong',
+    front: 'Hoạt động cộng đồng là gì?',
+    back: 'Là những hoạt động được tổ chức bởi các cá nhân, tập thể nhằm mang lại lợi ích chung cho cộng đồng.',
+  },
+  {
+    id: 'fc-2',
+    topicId: 'cong-dong',
+    front: 'Nêu 2 nhóm lợi ích khi công dân tích cực tham gia hoạt động cộng đồng.',
+    back: '1) Cá nhân: Mở rộng hiểu biết, rèn kĩ năng, đóng góp công sức trí tuệ, nâng cao giá trị bản thân.\n2) Xã hội: Phát huy sức mạnh cộng đồng, xây dựng đoàn kết, nhân ái, đất nước văn minh giàu mạnh.',
+  },
+  {
+    id: 'fc-3',
+    topicId: 'cong-dong',
+    front: 'Học sinh cần làm gì để hưởng ứng phong trào hoạt động cộng đồng?',
+    back: 'Nâng cao ý thức tuyên truyền về hoạt động cộng đồng; dọn dẹp vệ sinh đường phố, kêu gọi mọi người cùng tham gia.',
+  },
+  {
+    id: 'fc-4',
+    topicId: 'cong-dong',
+    front: 'Những hành vi nào TRÁI với tinh thần tích cực tham gia hoạt động cộng đồng?',
+    back: 'Thờ ơ trước khó khăn của người dân; vô cảm với người gặp hoạn nạn.',
+  },
+  {
+    id: 'fc-5',
+    topicId: 'khach-quan',
+    front: 'Thế nào là Khách quan?',
+    back: 'Khách quan là nhìn nhận sự vật, hiện tượng chính xác, trung thực, không định kiến, thiên vị.',
+  },
+  {
+    id: 'fc-6',
+    topicId: 'khach-quan',
+    front: 'Thế nào là Công bằng?',
+    back: 'Công bằng là đối xử bình đẳng, không thiên vị, không phân biệt đối xử trên cơ sở phù hợp với lẽ phải, đạo đức và pháp luật.',
+  },
+  {
+    id: 'fc-7',
+    topicId: 'khach-quan',
+    front: 'Khách quan, công bằng đòi hỏi chúng ta phải TRÁNH những biểu hiện nào?',
+    back: 'Định kiến, hẹp hòi, thiên vị.',
+  },
+  {
+    id: 'fc-8',
+    topicId: 'khach-quan',
+    front: 'Câu tục ngữ nào thể hiện thái độ khách quan trong cuộc sống?',
+    back: '"Nói có sách, mách có chứng".',
+  },
+  {
+    id: 'fc-9',
+    topicId: 'khach-quan',
+    front: 'Ý nghĩa của thái độ khách quan và công bằng là gì?',
+    back: 'Giúp nhìn nhận đúng bản chất để ra quyết định chính xác và ứng xử văn hóa; đồng thời bảo vệ quyền lợi chính đáng, giúp mọi người có cơ hội phát triển bình đẳng, tự tin.',
+  },
+  {
+    id: 'fc-10',
+    topicId: 'hoa-binh',
+    front: 'Bảo vệ hòa bình mang lại ý nghĩa to lớn nào cho nhân loại?',
+    back: 'Tạo môi trường ổn định để các quốc gia hợp tác phát triển.',
+  },
+  {
+    id: 'fc-11',
+    topicId: 'hoa-binh',
+    front: 'Việc làm nào trực tiếp góp phần bảo vệ hòa bình trong ứng xử?',
+    back: 'Giải quyết mâu thuẫn bằng thương lượng, hòa giải (tránh thái độ hiếu chiến, xung đột).',
+  },
+  {
+    id: 'fc-12',
+    topicId: 'hoa-binh',
+    front: 'Học sinh tích cực tham gia giao lưu văn hóa quốc tế mang lại ý nghĩa gì?',
+    back: 'Tăng cường tình đoàn kết các dân tộc.',
+  },
+];
+
+export const QUIZZES = [
+  {
+    id: 'q-1',
+    topicId: 'cong-dong',
+    question: 'Hoạt động cộng đồng là những hoạt động do cá nhân, tập thể tổ chức nhằm mục đích gì?',
+    options: [
+      'Mang lại lợi ích riêng cho nhóm bạn thân',
+      'Mang lại lợi ích chung cho cộng đồng',
+      'Chỉ để lấy thành tích thi đua cá nhân',
+      'Tạo sự cạnh tranh giữa các tập thể',
+    ],
+    correctIndex: 1,
+    explanation: 'Hoạt động cộng đồng là hoạt động được tổ chức bởi cá nhân, tập thể nhằm mang lại lợi ích chung cho cộng đồng.',
+  },
+  {
+    id: 'q-2',
+    topicId: 'cong-dong',
+    question: 'Hành vi nào dưới đây thể hiện sự tích cực tham gia các hoạt động cộng đồng?',
+    options: [
+      'Thờ ơ trước khó khăn của người dân',
+      'Vô cảm với người gặp hoạn nạn',
+      'Nhiệt tình tham gia dọn dẹp, tích cực thu gom rác',
+      'Chỉ đứng nhìn khi mọi người cùng làm vệ sinh',
+    ],
+    correctIndex: 2,
+    explanation: 'Nhiệt tình tham gia dọn dẹp và tích cực thu gom rác là biểu hiện rõ ràng của tinh thần tích cực tham gia hoạt động cộng đồng.',
+  },
+  {
+    id: 'q-3',
+    topicId: 'cong-dong',
+    question: 'Hành vi nào dưới đây TRÁI với tinh thần tích cực tham gia hoạt động cộng đồng?',
+    options: [
+      'Tuyên truyền về hoạt động cộng đồng',
+      'Kêu gọi mọi người dọn vệ sinh đường phố',
+      'Tự giác tham gia hoạt động vì lợi ích chung',
+      'Thờ ơ trước khó khăn của người dân, vô cảm với người gặp hoạn nạn',
+    ],
+    correctIndex: 3,
+    explanation: 'Thờ ơ và vô cảm với khó khăn, hoạn nạn của người khác là hành vi trái với tinh thần tích cực tham gia hoạt động cộng đồng.',
+  },
+  {
+    id: 'q-4',
+    topicId: 'cong-dong',
+    question: 'Việc tự giác tham gia hoạt động mang lại lợi ích chung cho xã hội là biểu hiện của phẩm chất nào?',
+    options: [
+      'Tích cực tham gia hoạt động cộng đồng',
+      'Thái độ hẹp hòi, thiên vị',
+      'Tính bảo thủ, định kiến',
+      'Sự thờ ơ trước tập thể',
+    ],
+    correctIndex: 0,
+    explanation: 'Tự giác tham gia các hoạt động mang lại lợi ích chung cho xã hội chính là biểu hiện của Tích cực tham gia hoạt động cộng đồng.',
+  },
+  {
+    id: 'q-5',
+    topicId: 'khach-quan',
+    question: 'Khách quan là nhìn nhận sự vật, hiện tượng như thế nào?',
+    options: [
+      'Theo cảm tính cá nhân và tình cảm riêng',
+      'Chính xác, trung thực, không định kiến, thiên vị',
+      'Ưu tiên ý kiến của người quen trước',
+      'Phóng đại khuyết điểm của người khác',
+    ],
+    correctIndex: 1,
+    explanation: 'Khách quan là nhìn nhận sự vật, hiện tượng chính xác, trung thực, không định kiến, thiên vị.',
+  },
+  {
+    id: 'q-6',
+    topicId: 'khach-quan',
+    question: 'Công bằng là việc đối xử bình đẳng, không thiên vị giữa người với người trên cơ sở phù hợp với điều gì?',
+    options: [
+      'Sở thích của người lãnh đạo',
+      'Mối quan hệ thân quen trong nhóm',
+      'Lẽ phải, đạo đức và pháp luật',
+      'Hoàn cảnh gia đình giàu hay nghèo',
+    ],
+    correctIndex: 2,
+    explanation: 'Công bằng là đối xử bình đẳng, không thiên vị trên cơ sở phù hợp với lẽ phải, đạo đức và pháp luật.',
+  },
+  {
+    id: 'q-7',
+    topicId: 'khach-quan',
+    question: 'Khách quan, công bằng đòi hỏi mỗi người khi xem xét vấn đề phải TRÁNH biểu hiện nào?',
+    options: [
+      'Tôn trọng và bảo vệ lẽ phải',
+      'Lắng nghe ý kiến từ hai phía',
+      'Định kiến, hẹp hòi, thiên vị',
+      'Đánh giá đúng với bản chất sự việc',
+    ],
+    correctIndex: 2,
+    explanation: 'Khi xem xét vấn đề, cần tuyệt đối tránh biểu hiện định kiến, hẹp hòi, thiên vị.',
+  },
+  {
+    id: 'q-8',
+    topicId: 'khach-quan',
+    question: 'Hành vi nào KHÔNG thể hiện sự công bằng trong cuộc sống?',
+    options: [
+      'Lắng nghe ý kiến từ hai phía trước khi nhận xét',
+      'Ưu tiên cộng điểm cho bạn cùng nhóm, người quen',
+      'Bình bầu dựa trên tiêu chí thi đua đã thống nhất',
+      'Đối xử hòa đồng, không phân biệt hoàn cảnh gia đình',
+    ],
+    correctIndex: 1,
+    explanation: 'Ưu tiên cộng điểm cho bạn cùng nhóm hoặc người quen là biểu hiện thiên vị, thiếu công bằng.',
+  },
+  {
+    id: 'q-9',
+    topicId: 'khach-quan',
+    question: 'Câu tục ngữ nào thể hiện thái độ khách quan trong cuộc sống?',
+    options: [
+      'Nói có sách, mách có chứng',
+      'Lá lành đùm lá rách',
+      'Uống nước nhớ nguồn',
+      'Một con ngựa đau cả tàu bỏ cỏ',
+    ],
+    correctIndex: 0,
+    explanation: '"Nói có sách, mách có chứng" nhấn mạnh việc nói và đánh giá phải dựa trên chứng cứ, cơ sở thực tế khách quan.',
+  },
+  {
+    id: 'q-10',
+    topicId: 'hoa-binh',
+    question: 'Việc làm nào sau đây góp phần bảo vệ hòa bình?',
+    options: [
+      'Khích bác, gây chia rẽ giữa các nhóm',
+      'Giải quyết mâu thuẫn bằng thương lượng, hòa giải',
+      'Dùng bạo lực để áp đặt ý kiến',
+      'Thờ ơ với các hoạt động vì hòa bình',
+    ],
+    correctIndex: 1,
+    explanation: 'Giải quyết mâu thuẫn bằng thương lượng, hòa giải là việc làm thiết thực góp phần bảo vệ hòa bình.',
+  },
+  {
+    id: 'q-11',
+    topicId: 'hoa-binh',
+    question: 'Bảo vệ hòa bình mang lại ý nghĩa to lớn nào đối với sự phát triển của nhân loại?',
+    options: [
+      'Giúp một quốc gia tách biệt hoàn toàn với thế giới',
+      'Tạo môi trường ổn định để các quốc gia hợp tác phát triển',
+      'Chỉ có lợi ích cho người lớn, không liên quan đến học sinh',
+      'Làm giảm sự đa dạng văn hóa giữa các dân tộc',
+    ],
+    correctIndex: 1,
+    explanation: 'Bảo vệ hòa bình tạo môi trường ổn định để các quốc gia hợp tác và phát triển.',
+  },
+  {
+    id: 'q-12',
+    topicId: 'hoa-binh',
+    question: 'Thái độ nào KHÔNG phù hợp với tinh thần bảo vệ hòa bình?',
+    options: [
+      'Hiếu chiến, xung đột',
+      'Thân thiện, lắng nghe và chia sẻ',
+      'Tôn trọng văn hóa, phong tục nước bạn',
+      'Thương lượng, hòa giải khi có bất đồng',
+    ],
+    correctIndex: 0,
+    explanation: 'Thái độ hiếu chiến, xung đột hoàn toàn trái ngược và không phù hợp với bảo vệ hòa bình.',
+  },
+  {
+    id: 'q-13',
+    topicId: 'hoa-binh',
+    question: 'Việc học sinh tích cực tham gia giao lưu văn hóa quốc tế mang lại ý nghĩa gì?',
+    options: [
+      'Tăng cường tình đoàn kết các dân tộc',
+      'Chỉ để giải trí sau giờ học',
+      'Thay thế hoàn toàn bản sắc văn hóa dân tộc mình',
+      'Thể hiện sự cạnh tranh hơn thua với bạn bè quốc tế',
+    ],
+    correctIndex: 0,
+    explanation: 'Giao lưu văn hóa quốc tế giúp học sinh hiểu biết lẫn nhau và tăng cường tình đoàn kết các dân tộc.',
+  },
+  {
+    id: 'q-14',
+    type: 'tf',
+    topicId: 'cong-dong',
+    question: 'Nhận định sau Đúng hay Sai: "Thờ ơ trước khó khăn của người dân, vô cảm với người gặp hoạn nạn là hành vi trái với tinh thần tích cực tham gia hoạt động cộng đồng."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation: 'Đúng. Thờ ơ và vô cảm với người gặp hoạn nạn là những hành vi trái ngược hoàn toàn với tinh thần tích cực tham gia hoạt động cộng đồng.',
+  },
+  {
+    id: 'q-15',
+    type: 'tf',
+    topicId: 'cong-dong',
+    question: 'Nhận định sau Đúng hay Sai: "Tham gia hoạt động cộng đồng chỉ mang lại lợi ích cho xã hội chứ không giúp ích cho bản thân người tham gia."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation: 'Sai. Hoạt động cộng đồng còn giúp cá nhân mở rộng hiểu biết, rèn luyện kĩ năng, nâng cao giá trị bản thân và được mọi người yêu mến.',
+  },
+  {
+    id: 'q-16',
+    type: 'tf',
+    topicId: 'khach-quan',
+    question: 'Nhận định sau Đúng hay Sai: "Ưu tiên cộng điểm cho bạn cùng nhóm hoặc người quen là biểu hiện của sự công bằng trong cuộc sống."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation: 'Sai. Đây là hành vi thiên vị, thiếu công bằng và không phù hợp với lẽ phải, đạo đức.',
+  },
+  {
+    id: 'q-17',
+    type: 'tf',
+    topicId: 'khach-quan',
+    question: 'Nhận định sau Đúng hay Sai: "Câu tục ngữ \'Nói có sách, mách có chứng\' thể hiện thái độ khách quan trong cuộc sống."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation: 'Đúng. Câu tục ngữ khuyên chúng ta khi nói hoặc đánh giá sự việc phải có căn cứ, chứng cứ chính xác, trung thực.',
+  },
+  {
+    id: 'q-18',
+    type: 'tf',
+    topicId: 'hoa-binh',
+    question: 'Nhận định sau Đúng hay Sai: "Chuyện hòa bình hay chiến tranh là việc của người lớn, học sinh tham gia vẽ tranh về hòa bình không có tác dụng gì."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation: 'Sai. Học sinh tham gia vẽ tranh "Em yêu hòa bình" thể hiện trách nhiệm, ý thức bảo vệ hòa bình và góp phần lan tỏa thông điệp hòa bình tới cộng đồng.',
+  },
+  {
+    id: 'q-19',
+    type: 'tf',
+    topicId: 'hoa-binh',
+    question: 'Nhận định sau Đúng hay Sai: "Giải quyết mâu thuẫn bằng thương lượng, hòa giải là việc làm góp phần bảo vệ hòa bình."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation: 'Đúng. Thương lượng và hòa giải giúp tháo gỡ bất đồng một cách ôn hòa, tránh xung đột và hiếu chiến.',
+  },
+];
+
+export const SITUATIONS = [
+  {
+    id: 'sit-1',
+    topicId: 'khach-quan',
+    badge: 'Tình huống II.6a',
+    title: 'Bình bầu "Học sinh tiêu biểu của tháng"',
+    scenario:
+      'Trong giờ sinh hoạt lớp, khi bình bầu danh hiệu "Học sinh tiêu biểu của tháng", lớp trưởng đề xuất chọn bạn Nam vì luôn có ý thức tốt và tích cực được ghi lại trong sổ thi đua. Bạn Lan phản đối và muốn chọn bạn Tú (là bạn thân của Lan) dù Tú có đi học muộn.',
+    prompt: 'Chọn TẤT CẢ các phân tích ĐÚNG về tình huống trên:',
+    options: [
+      { id: 'a', text: 'Đề xuất của lớp trưởng là khách quan, dựa trên tiêu chí thực tế.', isCorrect: true },
+      { id: 'b', text: 'Cả lớp nên công khai bình bầu dựa trên tiêu chí thi đua đã thống nhất.', isCorrect: true },
+      { id: 'c', text: 'Bạn Lan nhận xét đúng vì bạn thân hiểu nhau nhất.', isCorrect: false },
+      { id: 'd', text: 'Thiếu khách quan, công bằng trong đánh giá sẽ làm mất đoàn kết.', isCorrect: true },
+    ],
+    explanation:
+      'Lớp trưởng đã đánh giá khách quan dựa vào sổ thi đua. Việc Lan thiên vị bạn thân dù Tú đi học muộn là thiếu khách quan, công bằng và có thể làm mất đoàn kết lớp.',
+  },
+  {
+    id: 'sit-2',
+    topicId: 'khach-quan',
+    badge: 'Tình huống II.6b',
+    title: 'Phong trào ứng xử học đường văn minh, công bằng',
+    scenario:
+      'Nhà trường phát động phong trào "Xây dựng văn hóa ứng xử học đường văn minh, công bằng". Nếu tham gia phong trào này, em sẽ thực hiện những hành động nào?',
+    prompt: 'Chọn các hành động ĐÚNG nên thực hiện:',
+    options: [
+      { id: 'a', text: 'Lắng nghe ý kiến từ hai phía trước khi nhận xét về sự việc mâu thuẫn.', isCorrect: true },
+      { id: 'b', text: 'Đối xử hòa đồng, tôn trọng, không phân biệt hoàn cảnh gia đình.', isCorrect: true },
+      { id: 'c', text: 'Chỉ bênh vực bạn trong nhóm thân của mình khi có tranh cãi.', isCorrect: false },
+      { id: 'd', text: 'Đánh giá người khác ngay lập tức theo cảm tính ban đầu.', isCorrect: false },
+    ],
+    explanation:
+      'Để ứng xử văn minh, công bằng, học sinh cần lắng nghe từ hai phía trước khi nhận xét và đối xử hòa đồng, tôn trọng, không phân biệt hoàn cảnh gia đình.',
+  },
+  {
+    id: 'sit-3',
+    topicId: 'hoa-binh',
+    badge: 'Tình huống III.5a',
+    title: 'Cuộc thi vẽ tranh "Em yêu hòa bình"',
+    scenario:
+      'Hưởng ứng cuộc thi vẽ tranh quốc tế với chủ đề "Em yêu hòa bình", bạn Hà hào hứng tham gia và vận động các bạn trong tổ cùng vẽ. Thấy vậy, Quân nói: "Chuyện hòa bình hay chiến tranh là việc của người lớn, học sinh tham gia vẽ tranh thì không có tác dụng!"',
+    prompt: 'Chọn nhận định phân tích ĐÚNG:',
+    options: [
+      {
+        id: 'a',
+        text: 'Việc làm của Hà thể hiện trách nhiệm và ý thức bảo vệ hòa bình; tranh vẽ giúp học sinh lan tỏa thông điệp hòa bình tới cộng đồng.',
+        isCorrect: true,
+      },
+      {
+        id: 'b',
+        text: 'Ý kiến của Quân đúng vì học sinh còn nhỏ chưa thể làm gì cho hòa bình.',
+        isCorrect: false,
+      },
+      {
+        id: 'c',
+        text: 'Bảo vệ hòa bình là trách nhiệm chung, học sinh có thể góp phần bằng những việc làm phù hợp lứa tuổi.',
+        isCorrect: true,
+      },
+    ],
+    explanation:
+      'Suy nghĩ của Quân chưa đúng. Việc tham gia vẽ tranh như bạn Hà thể hiện trách nhiệm, ý thức bảo vệ hòa bình và giúp lan tỏa thông điệp hòa bình tới cộng đồng.',
+  },
+  {
+    id: 'sit-4',
+    topicId: 'hoa-binh',
+    badge: 'Tình huống III.5b',
+    title: 'Giao lưu trực tuyến với học sinh nước ngoài',
+    scenario:
+      'Nhà trường tổ chức buổi giao lưu trực tuyến với học sinh một trường trung học ở nước ngoài nhằm tăng cường tình hữu nghị và hiểu biết văn hóa. Để buổi giao lưu đạt hiệu quả tốt, học sinh tham gia cần làm gì?',
+    prompt: 'Chọn TẤT CẢ những việc học sinh cần chuẩn bị và thực hiện:',
+    options: [
+      { id: 'a', text: 'Tìm hiểu trước về văn hóa, phong tục của nước bạn để ứng xử tôn trọng.', isCorrect: true },
+      { id: 'b', text: 'Chuẩn bị văn nghệ để giới thiệu vẻ đẹp hòa bình của Việt Nam.', isCorrect: true },
+      { id: 'c', text: 'Thân thiện, lắng nghe và chia sẻ chân thành với bạn bè quốc tế.', isCorrect: true },
+      { id: 'd', text: 'Chỉ nói về mình, không cần quan tâm phong tục nước bạn.', isCorrect: false },
+    ],
+    explanation:
+      'Cần kết hợp cả 3 việc: tìm hiểu văn hóa phong tục nước bạn để tôn trọng, chuẩn bị tiết mục giới thiệu vẻ đẹp hòa bình Việt Nam, và giữ thái độ thân thiện, lắng nghe, chia sẻ chân thành.',
+  },
+];
+
+export const BEHAVIOR_SORT_ITEMS = [
+  { id: 'b1', text: 'Nhiệt tình tham gia dọn dẹp, thu gom rác', group: 'good' },
+  { id: 'b2', text: 'Thờ ơ trước khó khăn của người dân', group: 'bad' },
+  { id: 'b3', text: 'Vô cảm với người gặp hoạn nạn', group: 'bad' },
+  { id: 'b4', text: 'Ưu tiên cộng điểm cho bạn cùng nhóm, người quen', group: 'bad' },
+  { id: 'b5', text: 'Lắng nghe ý kiến từ hai phía trước khi nhận xét', group: 'good' },
+  { id: 'b6', text: 'Giải quyết mâu thuẫn bằng thương lượng, hòa giải', group: 'good' },
+  { id: 'b7', text: 'Thái độ hiếu chiến, gây xung đột', group: 'bad' },
+  { id: 'b8', text: 'Đối xử hòa đồng, không phân biệt hoàn cảnh gia đình', group: 'good' },
+];
+
+export const FILL_BLANKS = [
+  {
+    id: 'fb-1',
+    topicId: 'khach-quan',
+    before: 'Câu tục ngữ thể hiện thái độ khách quan trong cuộc sống: "Nói có sách, ',
+    after: '".',
+    answer: 'mách có chứng',
+    wordBank: ['mách có chứng', 'làm có hội', 'nói có lý', 'xem có bằng'],
+    hint: 'Câu tục ngữ quen thuộc về việc nói năng phải có bằng chứng rõ ràng.',
+  },
+  {
+    id: 'fb-2',
+    topicId: 'khach-quan',
+    before: 'Khách quan, công bằng đòi hỏi mỗi người khi xem xét vấn đề phải tránh biểu hiện ',
+    after: '.',
+    answer: 'định kiến, hẹp hòi, thiên vị',
+    wordBank: ['định kiến, hẹp hòi, thiên vị', 'thân thiện, hòa đồng, cởi mở', 'trung thực, thẳng thắn, công tâm'],
+    hint: 'Gồm 3 tính từ chỉ thái độ thiếu khách quan và thiếu công bằng.',
+  },
+  {
+    id: 'fb-3',
+    topicId: 'hoa-binh',
+    before: 'Việc làm góp phần bảo vệ hòa bình: Giải quyết mâu thuẫn bằng ',
+    after: '.',
+    answer: 'thương lượng, hòa giải',
+    wordBank: ['thương lượng, hòa giải', 'hiếu chiến, xung đột', 'im lặng, né tránh'],
+    hint: 'Cách ứng xử ôn hòa để tháo gỡ bất đồng.',
+  },
+  {
+    id: 'fb-4',
+    topicId: 'hoa-binh',
+    before: 'Bảo vệ hòa bình tạo môi trường ổn định để các quốc gia ',
+    after: '.',
+    answer: 'hợp tác phát triển',
+    wordBank: ['hợp tác phát triển', 'cạnh tranh gay gắt', 'đóng cửa tách biệt'],
+    hint: 'Ý nghĩa to lớn của hòa bình đối với sự phát triển của nhân loại.',
+  },
+  {
+    id: 'fb-5',
+    topicId: 'cong-dong',
+    before: 'Việc tự giác tham gia hoạt động mang lại lợi ích chung cho xã hội là biểu hiện của ',
+    after: '.',
+    answer: 'Tích cực tham gia hoạt động cộng đồng',
+    wordBank: [
+      'Tích cực tham gia hoạt động cộng đồng',
+      'Khách quan và công bằng',
+      'Bảo vệ hòa bình',
+    ],
+    hint: 'Tên của Chủ đề I trong đề cương.',
+  },
+  {
+    id: 'fb-6',
+    topicId: 'khach-quan',
+    before: 'Công bằng là đối xử bình đẳng, không thiên vị trên cơ sở phù hợp với ',
+    after: '.',
+    answer: 'lẽ phải, đạo đức và pháp luật',
+    wordBank: [
+      'lẽ phải, đạo đức và pháp luật',
+      'tình cảm cá nhân và bạn thân',
+      'thói quen sinh hoạt hàng ngày',
+    ],
+    hint: '3 chuẩn mực nền tảng của sự công bằng.',
+  },
+];

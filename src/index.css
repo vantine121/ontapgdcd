@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    background-color: #f7f9fc;
+    color: #3c3c3c;
+  }
+}
+
+/* Duolingo-style 3D tactile button */
+.duo-btn {
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+
+.duo-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  border-bottom-width: 2px !important;
+  margin-top: 2px;
+}
+
+/* 3D Flashcard flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Gentle bounce for mascot/badges */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 3s ease-in-out infinite;
+}
